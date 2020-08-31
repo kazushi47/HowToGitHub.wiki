@@ -22,4 +22,9 @@ Wikiは特にファイルを作ることなく、更にページごとの管理�
 (ちなみにIssueやプルリクのコメントもマークダウン形式で記述できます。)  
 ![Wiki_write](https://user-images.githubusercontent.com/61966044/91663990-25e15e00-eb27-11ea-9b0b-194eb30a9f8c.png)
 1. Write と Preview を切り替えて仕上がりを見ながら編集します。
-2. 「Save Page」をクリックして編集完了です。
+2. 「Save Page」をクリックして編集完了です。  
+  
+但し、次の3つは特殊ページなのでタイトル命名の際は気を付けてください。  
+* Home - トップページ
+* _Sidebar - 常に横に表示される
+* _Footer - 常に下に表示される
