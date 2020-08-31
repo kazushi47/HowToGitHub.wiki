@@ -17,4 +17,5 @@ https://github.com/ こちらからGitHubに移動し、アカウント登録を
 ![setup_profile2](https://user-images.githubusercontent.com/61966044/91739432-d8c7bf80-ebec-11ea-9190-bfdc0af596eb.png)
 アイコン・ステータス・名前等を自由に設定できるのでやってみましょう。  
   
-以上です。特別なことはしません。
+以上です。特別なことはしません。  
+スマホアプリも最近出たので興味のある人は入れてみてください。
